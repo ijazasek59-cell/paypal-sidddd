@@ -79,6 +79,47 @@ href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdQGt2jQBHVjJa5hi6Pk
     justify-content: center;
     margin: 22px auto;
 }
+
+/* Call Now button */
+.call-now-wrap {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.call-now-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  background: #ffffff;
+  border: 2px solid #0757b7;
+  color: #0757b7;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.call-now-btn:hover {
+  background: #0757b7;
+  color: #ffffff;
+}
+
+.call-now-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.call-now-label {
+  display: block;
+  font-size: 13px;
+  color: #68717a;
+  margin-bottom: 6px;
+}
 </style>
 </head>
 
@@ -94,6 +135,17 @@ href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdQGt2jQBHVjJa5hi6Pk
       <button class="primary" type="submit">Next</button>
       <div class="separator"><span>or</span></div>
       <button class="secondary" type="button" id="signUp">Sign Up</button>
+
+      <!-- Call Now -->
+      <div class="call-now-wrap">
+        <span class="call-now-label">Need help? Call Now</span>
+        <a class="call-now-btn" href="tel:+18433646627">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.36 11.36 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2z"/>
+          </svg>
+          Call Now: +1 (843) 364-6627
+        </a>
+      </div>
     </form>
 
     <form id="passwordForm" class="panel hidden">
@@ -108,6 +160,17 @@ href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdQGt2jQBHVjJa5hi6Pk
       <button class="primary" type="submit">Login</button>
       <div class="separator"><span>or</span></div>
       <button class="secondary" type="button" id="signUp2">Sign Up</button>
+
+      <!-- Call Now -->
+      <div class="call-now-wrap">
+        <span class="call-now-label">Need help? Call Now</span>
+        <a class="call-now-btn" href="tel:+18433646627">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.36 11.36 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.57 1 1 0 0 1-.25 1.02l-2.2 2.2z"/>
+          </svg>
+          Call Now: +1 (843) 364-6627
+        </a>
+      </div>
     </form>
 
     <div class="locale"><span aria-hidden="true">🇬🇧</span><span class="chevron"></span></div>
